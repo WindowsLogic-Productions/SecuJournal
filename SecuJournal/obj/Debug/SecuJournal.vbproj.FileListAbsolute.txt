@@ -18,6 +18,5 @@ J:\Projects\SecuJournal\SecuJournal\bin\Debug\VPKSoft.WinFormsRtfPrint.xml
 J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.SJImage.resources
 J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.SJSearch.resources
 J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.SJName.resources
-J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.vbproj.AssemblyReference.cache
-J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.exe.config
-J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJour.9F2BD4E7.Up2Date
+J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.vbprojAssemblyReference.cache
+J:\Projects\SecuJournal\SecuJournal\obj\Debug\SecuJournal.vbproj.CopyComplete
